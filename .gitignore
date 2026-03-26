@@ -1,0 +1,16 @@
+# Build and environments
+node_modules/
+dist/
+build/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.local
+
+# Temp files
+temp_*
+*.log
+.DS_Store

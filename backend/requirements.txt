@@ -1,0 +1,6 @@
+pageindex
+fastapi
+uvicorn
+pydantic
+python-dotenv
+python-multipart
